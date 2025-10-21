@@ -1,8 +1,12 @@
 2.DETERMINATION-OF-CURRENT-IN-CIRCUIT-USING-MESH-ANALYSIS
+
+
 AIM:
+
 To determine the current in circuit using mesh analysis both theoretically and practically for a given DC circuit.
 
 APPARATUS REQUIRED:
+
 SL.NO APPARATUS SPECIFICATION QUANTITY
 RegulatedPowersupply( RPS)(0-30 V)1
 Ammeter ( 0 - 10 mA) MC 3
@@ -29,36 +33,18 @@ PROCEDURE:
 6.	Using the tabulated values, verify Kirchoff’s laws practically, and verify it theoretically.
 
 
-
-
 TABULATION:
 
 <img width="1031" height="756" alt="image" src="https://github.com/user-attachments/assets/50b134ed-49ea-4c83-aa3b-1bb2c792b5eb" />
 
- 
-
-
-
-
-
-
-
-
-
-
 CALCULATION:
- <img width="740" height="1231" alt="image" src="https://github.com/user-attachments/assets/8909a76f-745f-45a1-a790-4a1b6532c81b" />
+
+<img width="740" height="1231" alt="image" src="https://github.com/user-attachments/assets/8909a76f-745f-45a1-a790-4a1b6532c81b" />
 <img width="940" height="1329" alt="image" src="https://github.com/user-attachments/assets/7811ec48-475b-40db-8ac5-b2e376076eaa" />
-
-
-
-
- 
 
 
 MARK SPLIT UP:
  <img width="940" height="802" alt="image" src="https://github.com/user-attachments/assets/7f807754-6ec5-4ddd-b655-917353892f70" />
-
 
 RESULT:
 Thus, the Mesh analysis is verified practically and theoretically. The resultant currents for / V supply are:
